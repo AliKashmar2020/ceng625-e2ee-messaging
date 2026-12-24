@@ -45,6 +45,8 @@ tests/
   test_crypto.py     44 automated tests (normal, invalid and adversarial cases)
   benchmark.py       performance measurements
 keys/                created at runtime - ignored by Git, never uploaded
+run_app.bat          Windows: double-click to start the app
+run_tests.bat        Windows: double-click to run tests + benchmark
 requirements.txt     Python dependencies
 ```
 
@@ -82,6 +84,9 @@ No configuration file is needed. Defaults are defined in the code:
 | Maximum package size | 50 MB | `message_format.MAX_PACKAGE_BYTES` |
 
 ## 6. Running the application
+**Windows (easiest):** double-click **`run_app.bat`** in the project folder.
+
+**Any system (terminal):**
 ```bash
 python src/gui.py
 ```
@@ -118,6 +123,9 @@ python src/message_format.py   # JSON package and invalid-package rejection
 ```
 
 ## 7. Testing
+**Windows (easiest):** double-click **`run_tests.bat`** (runs the tests, then the benchmark).
+
+**Any system (terminal):**
 ```bash
 python -m unittest discover tests -v   # 44 automated tests
 python tests/benchmark.py              # performance measurements
