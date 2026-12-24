@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- CENG625 project: never upload keys or secrets ----
+keys/
+*.pem
+*.key
